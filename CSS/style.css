@@ -1,0 +1,287 @@
+:root{
+    --moradito: #5839FA;
+    --Morado-rosadito: #D539FA;
+    --moradooo:#9639FA; 
+    --azul:#3959FA;
+    --rosa: #f199db;
+    --lila:#E1C7FD;
+}
+html{
+    box-sizing: border-box;
+}
+    *, * :before, *:after{
+        box-sizing: inherit;
+    }
+
+  
+       
+.pacifico-regular {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html{font-size: 62.5%;}
+body{font-size: 16px;
+font-family: "Pacifico", cursive;
+background-image: linear-gradient(to top,#e4ffee 0%, #62ff89 100%);
+}
+
+h1{ 
+    text-align: center;
+    font-size: 2rem;
+    width: 3.8rem;
+}
+h1,h2,h3{
+    text-align: center;
+}
+span{
+    font-size: 2 rem;
+}
+.titulo{
+    text-align: center;
+    font-size: 3.8rem;
+    color: var(--rosa)
+}
+.titulo span{
+    font-size: 2rem;
+    color: var(--moradito)
+}
+.contenedor{
+    width: 120 rem;
+    margin: 0 auto;
+}
+.nav-bg{
+    background-color:var(--Morado-rosadito)
+}
+.navegacion-principal{
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: var(--rosa);
+}
+
+/*
+@media (min-width: 768px) {
+    .navegacion-principal{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}*/
+
+.navegacion-principal a{
+    color: var(--Morado-rosadito);
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 900;
+}
+
+.navegacion-principal a:hover{
+    color: var(--rosa);
+    font-size: 2rem;
+    background-color: var(--rosa);
+    font-weight:900;
+    padding: 1rem;
+    border-radius: 5px;
+}
+
+.hero{
+    background-image: url(../IMG/Shrek.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 450px;
+    position: relative;
+    margin-bottom: 2rem;
+}
+
+.contenido-hero{
+    position: absolute;
+    background-color: #c9ffa991;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.contenido-hero .ubicacion{
+    display: flex;
+    align-items: flex-end;
+}
+.contenido-hero h2{
+    color: #fa39ca31;
+}
+
+.contenido-hero p{
+    color: var(--Morado-rosadito)
+}
+.boton{
+    background-color: var(--lila);
+    color: var(--Morado-rosadito);
+    padding: 1rem 3rem;
+    margin-top: 2rem;
+    font-size: 2rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: 500;
+    border-radius: .5rem;
+    width: 90%;
+    text-align: center;
+}
+.boton:hover{
+    background-color: aliceblue;
+    color: #62ff89;
+}
+.sombra{
+    background-color: #d671bd7a;
+    padding: 2rem;
+}
+.servicios{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 1rem;
+    color: #E1C7FD;
+}
+.servicio{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.servicio h3{
+    color: var(--rosa);
+
+}
+.servicio p{
+    line-height: 2;
+    text-align: center;
+}
+.servicio .icono{
+    height:15rem;
+    width: 15rem;
+    background-color:var(--Morado-rosadito);
+    border-radius: 50%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+}
+
+pagina de personajes/
+.biografia img{
+width:200px;
+border-radius:15px;
+margin:20px;
+
+}body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color:#62ff89
+}
+
+.album-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 200px);
+    gap: 20px;
+    justify-content: center;
+}
+
+.album{
+    background: rgb(10, 93, 2);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 2px 6px rgba(65, 184, 18, 0.2);
+}
+
+.album img{
+    width: 100%;
+    border-radius: 8px;
+}
+
+.album p{
+    margin-top: 8px;
+    font-size: 14px;
+}
+body{
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+text-align: center;
+background-color:#e4ffee
+}
+
+body{
+    background: linear-gradient(to bottom, #63e28a, #a3f5c0);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1{
+    margin-top: 20px;
+}
+
+
+
+/* CONTENEDOR HORIZONTAL */
+.contenedor{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    flex-wrap: wrap; 
+}
+.contenedor{
+    display: flex;
+}
+
+/* TARJETAS */
+.card{
+    background: #6ccd63;
+    color: rgb(1, 67, 27);
+    width: 250px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 10px rgba(185, 162, 162, 0.3);
+}
+
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3{
+    margin: 10px 0;
+}
+.contenedor-personajes{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 por fila */
+    gap: 25px;
+    justify-items: center;
+}
+
+.tarjeta{
+    background-color: #0b4f00;
+    width: 240px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+
+.contenedor{
+    display: grid;
+    grid-template-columns: repeat(4, 250px);
+    justify-content: center;
+    gap: 25px;
+}
+
+.cuadro{
+    background: #0b4f00;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    color: white;
+}
+
+.cuadro img{
+    width: 100%;
+    border-radius: 10px;
+}
